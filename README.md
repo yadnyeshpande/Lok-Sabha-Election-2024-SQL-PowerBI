@@ -1,106 +1,116 @@
+
 # 🗳️ Lok Sabha Election 2024 Results Analysis | SQL & Power BI
 
-This project presents a comprehensive analysis of the **2024 Lok Sabha (Indian General) Election** using **SQL** and **Power BI**. By transforming raw voting data into meaningful insights, we aim to uncover patterns in vote shares, party performance, and constituency-level results across India.
+This project analyzes the **2024 Lok Sabha (Indian General) Election Results** using **SQL** and **Power BI**.  
+It transforms raw voting data into interactive insights about **party performance**, **vote shares**, and **constituency-level outcomes** across India.
 
 ---
 
-## 📌 Project Overview
+## 📘 Project Overview
 
-The **Lok Sabha Election 2024 Results Analysis** project leverages SQL queries and Power BI to understand India's democratic outcomes. The dataset contains detailed information on state-wise constituencies, political parties, vote counts (EVM and postal), winning margins, and candidates.
+The **Lok Sabha Election 2024 Analysis** combines SQL for data exploration and Power BI for visualization.  
+The dataset includes details such as constituencies, candidates, parties, vote counts (EVM & postal), and winning margins.
 
-The key focus areas include:
-- Party-wise seat distribution
-- Vote share analysis
-- Constituency-level comparisons
-- Margin of victory and competition
-- EVM vs postal vote trends
+### 🔍 Focus Areas
+- Party-wise seat distribution  
+- Vote share analysis  
+- Margin of victory and competition  
+- State and constituency comparisons  
+- EVM vs postal vote patterns  
 
 ---
 
 ## 🛠️ Tools Used
 
-- **SQL Server** — For querying, aggregation, and KPI extraction  
-  👉 [SQL Code](./Election_Result_2024_Analysis.sql)
-- **Power BI** — For data visualization and dashboarding  
-  👉 [Dashboard Screenshot](./election_Result_2024_Analysis.png)
-- **Excel** — Raw dataset in spreadsheet format  
-  👉 [Dataset File](./Dataset/election_result_2024.xlsx)
+| Tool | Purpose |
+|------|----------|
+| **SQL Server** | Querying, aggregation, and KPI extraction |
+| **Power BI** | Data visualization and dashboarding |
+| **Excel** | Data cleaning and preprocessing |
+
+📂 **Project Files**  
+- [SQL Script](./Election_Result_2024_Analysis.sql)  
+- [Power BI Dashboard Screenshot](./election_Result_2024_Analysis.png)  
+- [Dataset (Excel)](./Dataset/election_result_2024.xlsx)
 
 ---
 
-## 📂 Dataset Description
+## 📊 Dataset Description
 
-The dataset contains row-level data of each candidate contesting in every constituency for the 2024 Indian general elections. Key columns include:
+The dataset provides detailed records of every contesting candidate in the **2024 Indian General Elections**.
 
-| Column Name         | Description                                               |
-|---------------------|-----------------------------------------------------------|
-| `election_year`     | Year of the election (2024)                               |
-| `state_name`        | Name of the state                                         |
-| `constituency_name` | Name of the constituency                                  |
-| `constituency_type` | General or Reserved (e.g., ST, SC)                        |
-| `party_name`        | Name of the political party                               |
-| `candidate_name`    | Name of the contesting candidate                          |
-| `EVM_votes`         | Votes received through Electronic Voting Machines         |
-| `postal_votes`      | Votes received via postal ballots                         |
-| `total_votes`       | Combined total votes (EVM + postal)                       |
-| `rank`              | Rank based on total votes in the constituency             |
-| `units`             | Indicates absolute vote counts                            |
-
----
-
-## ❓ Questions Answered
-
-1. Which party secured the highest number of seats?
-2. What is the distribution of votes by party and state?
-3. Which candidates had the highest winning margins?
-4. How many total votes were cast through EVM and postal ballots?
-5. Which constituencies had the closest races?
-6. What percentage of seats were won by top political parties?
-7. How many independent candidates contested, and how did they perform?
+| Column Name | Description |
+|--------------|-------------|
+| `election_year` | Year of the election |
+| `state_name` | State where the election took place |
+| `constituency_name` | Name of the constituency |
+| `constituency_type` | Type (General / SC / ST) |
+| `party_name` | Political party name |
+| `candidate_name` | Candidate name |
+| `EVM_votes` | Votes through EVM |
+| `postal_votes` | Votes through postal ballots |
+| `total_votes` | Total votes (EVM + postal) |
+| `rank` | Rank of candidate in constituency |
+| `units` | Absolute vote counts |
 
 ---
 
-## 🔍 Key Insights
+## ❓ Key Questions Answered
 
-- **Bharatiya Janata Party (BJP)** secured the majority with **239 seats**.
-- **Indian National Congress (INC)** followed with **99 seats**.
-- **645 million total votes** were recorded, with **99.42% through EVMs**.
-- Close contests were observed in several constituencies, with margins under 1,000 votes.
-- Multiple constituencies had **10+ candidates**, indicating strong electoral competition.
-- NOTA (None of the Above) received **6 million+ votes**, signifying voter awareness.
+1. Which party won the most seats?  
+2. What is the vote share distribution by party and state?  
+3. Which candidates had the highest and lowest winning margins?  
+4. How many votes came from EVM vs postal ballots?  
+5. Which constituencies had the closest results?  
+6. What percentage of seats were won by major parties?  
+7. How did independent candidates perform?
 
 ---
 
-## 📊 Power BI Dashboard Features
+## 💡 Key Insights
 
-- **Top 5 Parties by Seats & Vote Share**
-- **State-wise Constituency Votes (Map)**
-- **EVM vs Postal Votes Overview**
-- **Victory Margins by Candidate**
-- **Interactive Filters by State & Constituency**
-- **Party-wise Constituency Table**
+- **BJP** secured the majority with **239 seats**.  
+- **INC** followed with **99 seats**.  
+- Over **645 million votes** were recorded, with **99.4% via EVMs**.  
+- Several constituencies had **winning margins under 1,000 votes**.  
+- **NOTA** received **6M+ votes**, showing increased voter awareness.  
+- Some constituencies had **10+ contesting candidates**, showing strong competition.
 
-> 📍 *See Power BI dashboard screenshots [here](./election_Result_2024_Analysis.png).*
+---
+
+## 📈 Power BI Dashboard Highlights
+
+- Top 5 Parties by Seats & Vote Share  
+- State-wise Map Visualization  
+- EVM vs Postal Vote Distribution  
+- Victory Margins by Candidate  
+- Party-wise Constituency Summary  
+- Interactive Filters (State, Party, Candidate)
+
+> 🖼️ *Dashboard Screenshot:* [View Here](./election_Result_2024_Analysis.png)
+
+---
+
 
 ---
 
 ## ✅ Conclusion
 
-This project highlights how structured query language (SQL) combined with Power BI can help decode complex election data into clear visual narratives. From identifying top-performing parties to analyzing vote shares and margins, this analysis provides valuable insights into the **2024 Indian General Elections**.
+This analysis shows how **SQL + Power BI** can convert complex election data into clear, visual insights.  
+From party performance to close contests, the project highlights key trends from the **2024 Lok Sabha Elections**.  
 
-The approach can be scaled to analyze elections across years and regions, making it a powerful framework for political and public data analytics.
-
----
+The same approach can be used for future elections or comparative political analysis.
 
 ---
 
 ## 📬 Contact
 
-**Author**:   Yadnyesh Pande
-**Mail**: yadnyeshpande342@gmail.com
+**Author:** Yadnyesh Pande  
+**Email:** [yadnyeshpande342@gmail.com](mailto:yadnyeshpande342@gmail.com)  
+**Location:**PUNE, Maharashtra, India  
 
 ---
 
-⭐ *Feel free to fork or star this repo if you found it useful!*
+⭐ *If you find this project helpful, don’t forget to star the repo!*
 
 
