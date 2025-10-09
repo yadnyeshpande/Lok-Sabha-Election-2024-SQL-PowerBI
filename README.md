@@ -96,8 +96,8 @@ The approach can be scaled to analyze elections across years and regions, making
 
 ## 📬 Contact
 
-**Author**: Mohan Kumar  
-**Mail**: mohan122000kumar@gmail.com
+**Author**:   Yadnyesh Pande
+**Mail**: yadnyeshpande342@gmail.com
 
 ---
 
